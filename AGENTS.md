@@ -69,7 +69,10 @@ tema só devolve o HTML. O [README](README.md) explica o uso; este arquivo, como
 
 - Tudo o que se move fica dentro de `@media (prefers-reduced-motion: no-preference)` e sob `[data-motion]`, que
   o `src/page.tsx` põe num invólucro com `display: contents` quando a configuração Movimento está ligada. O que
-  depende da rolagem fica também dentro de `@supports (animation-timeline: view())`.
+  depende da rolagem fica também dentro de `@supports (animation-timeline: view())`. O mesmo invólucro leva
+  `data-over` quando o cabeçalho transparente fica sobre o banner principal, para o CSS não depender de `:has()`.
+- Títulos grandes em maiúsculas ficam com entrelinha de 1,04 ou mais: abaixo disso, o til, o circunflexo e a
+  cedilha da Epilogue encostam na linha vizinha ("PROMOÇÃO DE VERÃO", "VOCÊ É ÚNICA").
 - O CSS de base é o estado parado e completo: sem suporte, sem movimento ou para quem pede menos movimento, o
   manifesto aparece aceso, os capítulos viram imagem e texto lado a lado, a galeria horizontal vira uma fileira
   que se desliza com o dedo, o antes e depois mostra as duas fotos lado a lado e as faixas ficam paradas.
