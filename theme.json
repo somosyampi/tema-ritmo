@@ -1,6 +1,6 @@
 {
   "name": "Ritmo",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "model": 2,
   "hosts": {
     "frame": [
@@ -56,7 +56,8 @@
       "estilos-prontos"
     ],
     "changes": [
-      "Primeira versão do tema, com animações ligadas à rolagem, a página de produto em palco e landing pages com seções novas de conversão."
+      "Títulos com mais espaço entre as linhas: a cedilha de uma linha não encosta mais no acento da linha de baixo.",
+      "CSS mais leve: as regras repetidas foram unidas, e cada página carrega menos código de estilo."
     ],
     "demo": "https://tema-ritmo.yampi-store.com",
     "images": [
