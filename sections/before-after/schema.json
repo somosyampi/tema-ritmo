@@ -1,6 +1,6 @@
 {
   "name": "Antes e depois",
-  "icon": "slider",
+  "icon": "angles-left-right",
   "pages": [
     "home",
     "product",

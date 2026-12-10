@@ -1,6 +1,6 @@
 {
   "name": "Galeria horizontal",
-  "icon": "carousel",
+  "icon": "image",
   "pages": [
     "home",
     "product",
