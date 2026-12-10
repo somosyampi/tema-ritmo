@@ -24,6 +24,8 @@
   --h2: calc(clamp(1.9rem, 1.05rem + 2.9vw, 3.9rem) * var(--hs));
   --h3: calc(clamp(1.2rem, 1.02rem + 0.6vw, 1.6rem) * var(--hs));
   --track: calc(var(--heading-tracking, -4) * 0.01em);
+  /* A 1,13em a cedilha toca o acento da maiúscula de baixo (Epilogue e Hanken até 900, Spectral); os 2px os separam. */
+  --leading: calc(1.13em + 2px);
   --gap: clamp(12px, 1.6vw, 24px);
   --section: calc(clamp(64px, 9vw, 144px) * var(--space, 1));
   --header-h: 64px;
@@ -146,7 +148,7 @@ h2,
 h3 {
   font-family: var(--heading);
   font-weight: var(--heading-weight, 800);
-  line-height: 1.06;
+  line-height: var(--leading);
   letter-spacing: var(--track);
   text-transform: var(--heading-case, uppercase);
   text-wrap: balance;
@@ -1482,7 +1484,7 @@ html[data-scroll] .site-header[data-style='cinema'] {
   align-items: baseline;
   gap: 14px;
   padding: 18px 0;
-  font: var(--heading-weight, 800) 26px / 1.06 var(--heading);
+  font: var(--heading-weight, 800) 26px / var(--leading) var(--heading);
   letter-spacing: var(--track);
   text-transform: var(--heading-case, uppercase);
   transition:
@@ -1596,7 +1598,7 @@ html[data-scroll] .site-header[data-style='cinema'] {
   gap: clamp(14px, 2vw, 28px);
   padding: clamp(14px, 2.2vh, 24px) 0;
   font-size: calc(clamp(2.1rem, 1rem + 4.6vw, 5.6rem) * var(--hs));
-  line-height: 1.06;
+  line-height: var(--leading);
 }
 
 .site-header[data-menu='fullscreen'] .menu-list > li > a:hover,
@@ -1939,7 +1941,7 @@ html[data-scroll] .site-header[data-style='cinema'] {
 .hero-title {
   max-width: 12ch;
   font-size: var(--display);
-  line-height: 1.04;
+  line-height: var(--leading);
 }
 
 .hero[data-align='center'] .hero-title {
@@ -2091,7 +2093,7 @@ html[data-scroll] .site-header[data-style='cinema'] {
 }
 
 .category-name {
-  font: var(--heading-weight, 800) var(--h3) / 1.06 var(--heading);
+  font: var(--heading-weight, 800) var(--h3) / var(--leading) var(--heading);
   letter-spacing: var(--track);
   text-transform: var(--heading-case, uppercase);
 }
@@ -2131,7 +2133,6 @@ html[data-scroll] .site-header[data-style='cinema'] {
   grid-column: 2;
   grid-row: 1;
   font-size: calc(clamp(2rem, 1rem + 4.2vw, 5.4rem) * var(--hs));
-  line-height: 1.04;
   transition:
     translate 0.5s var(--ease),
     color 0.3s;
@@ -2694,7 +2695,7 @@ html[data-scroll] .site-header[data-style='cinema'] {
 
 .manifesto-text {
   max-width: 20ch;
-  font: var(--heading-weight, 800) calc(clamp(2rem, 0.9rem + 4.4vw, 5.6rem) * var(--hs)) / 1.06 var(--heading);
+  font: var(--heading-weight, 800) calc(clamp(2rem, 0.9rem + 4.4vw, 5.6rem) * var(--hs)) / var(--leading) var(--heading);
   letter-spacing: var(--track);
   text-transform: var(--heading-case, uppercase);
   text-wrap: pretty;
@@ -2708,7 +2709,6 @@ html[data-scroll] .site-header[data-style='cinema'] {
 .manifesto-inner[data-size='xl'] .manifesto-text {
   max-width: 16ch;
   font-size: calc(clamp(2.5rem, 0.8rem + 6.6vw, 8rem) * var(--hs));
-  line-height: 1.04;
 }
 
 .fill .mark {
@@ -3452,7 +3452,7 @@ main[data-width='full'] .banners .wrap {
 }
 
 .logo-word {
-  font: var(--heading-weight, 800) calc(var(--logo-h, 32px) * 0.8) / 1 var(--heading);
+  font: var(--heading-weight, 800) calc(var(--logo-h, 32px) * 0.8) / var(--leading) var(--heading);
   letter-spacing: var(--track);
   opacity: 0.5;
 }
@@ -3614,7 +3614,7 @@ main[data-width='full'] .banners .wrap {
 }
 
 .stats-list dd {
-  font: var(--heading-weight, 800) calc(clamp(2.8rem, 1.2rem + 5vw, 6.5rem) * var(--hs)) / 0.9 var(--heading);
+  font: var(--heading-weight, 800) calc(clamp(2.8rem, 1.2rem + 5vw, 6.5rem) * var(--hs)) / var(--leading) var(--heading);
   letter-spacing: var(--track);
 }
 
@@ -3685,7 +3685,7 @@ main[data-width='full'] .banners .wrap {
 }
 
 .vt-body blockquote {
-  font: var(--heading-weight, 800) calc(clamp(1.6rem, 1rem + 2vw, 3rem) * var(--hs)) / 1.08 var(--heading);
+  font: var(--heading-weight, 800) calc(clamp(1.6rem, 1rem + 2vw, 3rem) * var(--hs)) / var(--leading) var(--heading);
   letter-spacing: var(--track);
   text-transform: var(--heading-case, uppercase);
 }
@@ -3891,7 +3891,6 @@ main[data-width='full'] .banners .wrap {
 
 .listing-head h1 {
   font-size: calc(clamp(2.6rem, 1rem + 6vw, 7.5rem) * var(--hs));
-  line-height: 1.04;
 }
 
 .listing-total {
@@ -5622,7 +5621,7 @@ button.gallery-main:enabled {
   padding: 14px 0;
   border-bottom: 2px solid transparent;
   color: var(--fg-2);
-  font: var(--heading-weight, 800) var(--h3) / 1.1 var(--heading);
+  font: var(--heading-weight, 800) var(--h3) / var(--leading) var(--heading);
   letter-spacing: var(--track);
   text-transform: var(--heading-case, uppercase);
   cursor: pointer;
@@ -6004,7 +6003,7 @@ button.gallery-main:enabled {
   padding-bottom: 16px;
   border-bottom: 2px solid transparent;
   color: var(--fg-2);
-  font: var(--heading-weight, 800) var(--h2) / 1 var(--heading);
+  font: var(--heading-weight, 800) var(--h2) / var(--leading) var(--heading);
   letter-spacing: var(--track);
   text-transform: var(--heading-case, uppercase);
   cursor: pointer;
@@ -6294,7 +6293,7 @@ button.gallery-main:enabled {
 
 .drawer-empty {
   padding: 64px 0 8px;
-  font: var(--heading-weight, 800) 28px / 1.1 var(--heading);
+  font: var(--heading-weight, 800) 28px / var(--leading) var(--heading);
   letter-spacing: var(--track);
   text-align: center;
   text-transform: var(--heading-case, uppercase);
@@ -6862,7 +6861,7 @@ body:has(.buy-bar) .site-footer {
 
   .lp-countdown[data-style='split'] .landing-countdown-title {
     max-width: 14ch;
-    font: var(--heading-weight, 800) 30px / 1.06 var(--heading);
+    font: var(--heading-weight, 800) 30px / var(--leading) var(--heading);
     letter-spacing: var(--track);
     text-transform: var(--heading-case, uppercase);
   }
@@ -6934,7 +6933,7 @@ body:has(.buy-bar) .site-footer {
 }
 
 .landing-guarantee strong {
-  font: var(--heading-weight, 800) var(--h3) / 1.1 var(--heading);
+  font: var(--heading-weight, 800) var(--h3) / var(--leading) var(--heading);
   letter-spacing: var(--track);
   text-transform: var(--heading-case, uppercase);
 }
@@ -7281,7 +7280,7 @@ main[data-lp='bold'] .lp-faq + * {
 
 .footer-logo {
   position: relative;
-  font: var(--heading-weight, 800) 28px / 1 var(--heading);
+  font: var(--heading-weight, 800) 28px / var(--leading) var(--heading);
   letter-spacing: var(--track);
   text-transform: var(--heading-case, uppercase);
 }
