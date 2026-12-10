@@ -1,0 +1,281 @@
+{
+  "name": "Faixa corrida",
+  "icon": "text-box",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "groups": [
+    "header",
+    "footer"
+  ],
+  "settings": [
+    {
+      "id": "payments",
+      "type": "boolean",
+      "label": "Pix e parcelas da loja",
+      "group": "Conteúdo",
+      "default": true,
+      "help": "Põe na faixa o desconto no Pix e as parcelas sem juros que a loja oferece."
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Frases",
+      "group": "Conteúdo",
+      "max": 8,
+      "fields": [
+        {
+          "id": "icon",
+          "type": "select",
+          "label": "Ícone",
+          "display": "images",
+          "options": [
+            {
+              "value": "truck",
+              "label": "Frete / Entrega",
+              "image": "/icons/truck.svg"
+            },
+            {
+              "value": "package",
+              "label": "Embalagem / Pedido",
+              "image": "/icons/package.svg"
+            },
+            {
+              "value": "return",
+              "label": "Troca / Devolução",
+              "image": "/icons/return.svg"
+            },
+            {
+              "value": "card",
+              "label": "Cartão de crédito",
+              "image": "/icons/card.svg"
+            },
+            {
+              "value": "pix",
+              "label": "Pix",
+              "image": "/icons/pix.svg"
+            },
+            {
+              "value": "barcode",
+              "label": "Boleto",
+              "image": "/icons/barcode.svg"
+            },
+            {
+              "value": "lock",
+              "label": "Compra segura",
+              "image": "/icons/lock.svg"
+            },
+            {
+              "value": "shield",
+              "label": "Garantia",
+              "image": "/icons/shield.svg"
+            },
+            {
+              "value": "chat",
+              "label": "Atendimento",
+              "image": "/icons/chat.svg"
+            },
+            {
+              "value": "phone",
+              "label": "Telefone",
+              "image": "/icons/phone.svg"
+            },
+            {
+              "value": "gift",
+              "label": "Presente / Brinde",
+              "image": "/icons/gift.svg"
+            },
+            {
+              "value": "clock",
+              "label": "Prazo / Tempo",
+              "image": "/icons/clock.svg"
+            },
+            {
+              "value": "star",
+              "label": "Qualidade / Avaliação",
+              "image": "/icons/star.svg"
+            },
+            {
+              "value": "heart",
+              "label": "Favorito / Cuidado",
+              "image": "/icons/heart.svg"
+            },
+            {
+              "value": "leaf",
+              "label": "Natural / Sustentável",
+              "image": "/icons/leaf.svg"
+            },
+            {
+              "value": "tag",
+              "label": "Preço / Etiqueta",
+              "image": "/icons/tag.svg"
+            },
+            {
+              "value": "percent",
+              "label": "Desconto",
+              "image": "/icons/percent.svg"
+            },
+            {
+              "value": "award",
+              "label": "Prêmio / Destaque",
+              "image": "/icons/award.svg"
+            },
+            {
+              "value": "sparkle",
+              "label": "Novidade / Brilho",
+              "image": "/icons/sparkle.svg"
+            },
+            {
+              "value": "bolt",
+              "label": "Energia / Desempenho",
+              "image": "/icons/bolt.svg"
+            },
+            {
+              "value": "drop",
+              "label": "Hidratação / Fórmula",
+              "image": "/icons/drop.svg"
+            },
+            {
+              "value": "ruler",
+              "label": "Medidas / Caimento",
+              "image": "/icons/ruler.svg"
+            },
+            {
+              "value": "pin",
+              "label": "Endereço / Loja física",
+              "image": "/icons/pin.svg"
+            },
+            {
+              "value": "store",
+              "label": "Loja",
+              "image": "/icons/store.svg"
+            },
+            {
+              "value": "check",
+              "label": "Confirmado",
+              "image": "/icons/check.svg"
+            }
+          ],
+          "default": "truck"
+        },
+        {
+          "id": "text",
+          "type": "text",
+          "label": "Texto"
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link"
+        }
+      ],
+      "default": [
+        {
+          "icon": "truck",
+          "text": "Entrega para todo o Brasil"
+        },
+        {
+          "icon": "return",
+          "text": "Trocas e devoluções facilitadas"
+        },
+        {
+          "icon": "lock",
+          "text": "Pagamento 100% seguro"
+        }
+      ]
+    },
+    {
+      "id": "speed",
+      "type": "select",
+      "label": "Velocidade",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "slow",
+          "label": "Lenta"
+        },
+        {
+          "value": "normal",
+          "label": "Normal"
+        },
+        {
+          "value": "fast",
+          "label": "Rápida"
+        }
+      ],
+      "default": "normal",
+      "display": "buttons"
+    },
+    {
+      "id": "direction",
+      "type": "select",
+      "label": "Sentido",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "left",
+          "label": "Para a esquerda"
+        },
+        {
+          "value": "right",
+          "label": "Para a direita"
+        }
+      ],
+      "default": "left",
+      "display": "buttons"
+    },
+    {
+      "id": "size",
+      "type": "select",
+      "label": "Tamanho do texto",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "s",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "accent",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    }
+  ]
+}

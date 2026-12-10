@@ -1,0 +1,148 @@
+{
+  "name": "Faixa de logos",
+  "icon": "grid-2-plus",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "groups": [
+    "footer"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Visto em"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Logos",
+      "group": "Conteúdo",
+      "max": 16,
+      "help": "Marcas que a loja vende, ou veículos que falaram dela, com autorização para usar o logo.",
+      "fields": [
+        {
+          "id": "image",
+          "type": "image",
+          "label": "Logo"
+        },
+        {
+          "id": "name",
+          "type": "text",
+          "label": "Nome"
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link"
+        }
+      ]
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "row",
+          "label": "Em linha"
+        },
+        {
+          "value": "marquee",
+          "label": "Correndo"
+        }
+      ],
+      "default": "marquee",
+      "display": "buttons"
+    },
+    {
+      "id": "height",
+      "type": "number",
+      "label": "Altura dos logos (px)",
+      "group": "Layout",
+      "min": 20,
+      "max": 80,
+      "step": 2,
+      "default": 32
+    },
+    {
+      "id": "monochrome",
+      "type": "boolean",
+      "label": "Logos em uma cor só",
+      "group": "Layout",
+      "default": true
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "s",
+      "display": "buttons"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "sections": [
+    {
+      "id": "banner",
+      "type": "hero"
+    },
+    {
+      "id": "faixa",
+      "type": "ticker"
+    },
+    {
+      "id": "categorias",
+      "type": "categories"
+    },
+    {
+      "id": "vitrine",
+      "type": "collection"
+    },
+    {
+      "id": "manifesto",
+      "type": "manifesto"
+    },
+    {
+      "id": "capitulos",
+      "type": "chapters"
+    },
+    {
+      "id": "galeria",
+      "type": "reel"
+    },
+    {
+      "id": "close",
+      "type": "closeup"
+    },
+    {
+      "id": "depoimentos",
+      "type": "testimonials"
+    },
+    {
+      "id": "novidades",
+      "type": "newsletter"
+    }
+  ]
+}

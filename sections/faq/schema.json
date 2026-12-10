@@ -1,0 +1,190 @@
+{
+  "name": "Perguntas frequentes",
+  "icon": "comment",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Perguntas frequentes"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Reunimos as dúvidas mais comuns. Se a sua não estiver aqui, fale com a gente."
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Perguntas",
+      "group": "Conteúdo",
+      "max": 20,
+      "fields": [
+        {
+          "id": "question",
+          "type": "text",
+          "label": "Pergunta"
+        },
+        {
+          "id": "answer",
+          "type": "richtext",
+          "label": "Resposta"
+        }
+      ],
+      "default": [
+        {
+          "question": "Qual é o prazo de entrega?",
+          "answer": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "O prazo e o frete são calculados no checkout, a partir do seu CEP."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "Posso trocar ou devolver?",
+          "answer": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Sim. Você tem 7 dias depois de receber o pedido para desistir da compra, como manda o Código de Defesa do Consumidor."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "Quais são as formas de pagamento?",
+          "answer": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Cartão de crédito, Pix e boleto, conforme o que a loja aceita no checkout."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "link_label",
+      "type": "text",
+      "label": "Texto do link",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "link",
+      "type": "url",
+      "label": "Link",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "split",
+          "label": "Título ao lado"
+        },
+        {
+          "value": "stacked",
+          "label": "Título em cima"
+        }
+      ],
+      "default": "split",
+      "display": "buttons"
+    },
+    {
+      "id": "single",
+      "type": "boolean",
+      "label": "Uma resposta aberta por vez",
+      "group": "Layout",
+      "default": true
+    },
+    {
+      "id": "first_open",
+      "type": "boolean",
+      "label": "Primeira resposta aberta",
+      "group": "Layout",
+      "default": false
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

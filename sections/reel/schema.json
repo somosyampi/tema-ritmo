@@ -1,0 +1,169 @@
+{
+  "name": "Galeria horizontal",
+  "icon": "carousel",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Lookbook"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Um dia em movimento"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Role a página: os quadros correm de lado."
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Quadros",
+      "group": "Conteúdo",
+      "max": 10,
+      "help": "No computador, a seção para na tela e os quadros correm com a rolagem; no celular, deslizam com o dedo.",
+      "fields": [
+        {
+          "id": "image",
+          "type": "image",
+          "label": "Imagem"
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "label": "Título"
+        },
+        {
+          "id": "text",
+          "type": "text",
+          "label": "Texto"
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link"
+        },
+        {
+          "id": "link_label",
+          "type": "text",
+          "label": "Texto do link"
+        }
+      ],
+      "default": [
+        {
+          "title": "Manhã",
+          "text": "Leve para começar o dia."
+        },
+        {
+          "title": "Tarde",
+          "text": "Do trabalho ao encontro, sem trocar de roupa."
+        },
+        {
+          "title": "Noite",
+          "text": "Quando a luz baixa, o detalhe aparece."
+        },
+        {
+          "title": "Fim de semana",
+          "text": "Sem pressa e sem roteiro."
+        }
+      ]
+    },
+    {
+      "id": "ratio",
+      "type": "select",
+      "label": "Formato dos quadros",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "portrait",
+          "label": "Retrato"
+        },
+        {
+          "value": "square",
+          "label": "Quadrado"
+        },
+        {
+          "value": "landscape",
+          "label": "Paisagem"
+        }
+      ],
+      "default": "portrait",
+      "display": "buttons"
+    },
+    {
+      "id": "numbers",
+      "type": "boolean",
+      "label": "Numerar os quadros",
+      "group": "Layout",
+      "default": true
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "sections": [
+    {
+      "id": "main",
+      "type": "product-main"
+    },
+    {
+      "id": "movimento",
+      "type": "product-motion"
+    },
+    {
+      "id": "detalhes",
+      "type": "product-closeups"
+    },
+    {
+      "id": "medidas",
+      "type": "size-table"
+    },
+    {
+      "id": "combos",
+      "type": "product-combos"
+    },
+    {
+      "id": "feedback",
+      "type": "product-feedback"
+    },
+    {
+      "id": "related",
+      "type": "product-related"
+    },
+    {
+      "id": "barra",
+      "type": "buy-bar"
+    }
+  ]
+}

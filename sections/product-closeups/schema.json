@@ -1,0 +1,112 @@
+{
+  "name": "Detalhes",
+  "icon": "images",
+  "pages": [
+    "product",
+    "landing"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Detalhes"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Cada ângulo, de perto"
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Detalhes",
+      "group": "Conteúdo",
+      "max": 6,
+      "help": "Sem imagem, cada detalhe usa uma foto do produto, na ordem do cadastro.",
+      "fields": [
+        {
+          "id": "image",
+          "type": "image",
+          "label": "Imagem"
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "label": "Legenda"
+        },
+        {
+          "id": "text",
+          "type": "textarea",
+          "label": "Texto"
+        }
+      ],
+      "default": [
+        {
+          "title": "De frente",
+          "text": "A peça inteira, como ela chega até você."
+        },
+        {
+          "title": "Em outro ângulo",
+          "text": "Para ver as formas, o volume e o acabamento."
+        }
+      ]
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

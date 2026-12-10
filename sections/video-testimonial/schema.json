@@ -1,0 +1,143 @@
+{
+  "name": "Vídeo depoimento",
+  "icon": "quote",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "url",
+      "type": "url",
+      "label": "Vídeo no YouTube",
+      "group": "Conteúdo",
+      "help": "Use só depoimentos reais, com a autorização de quem aparece."
+    },
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Depoimento"
+    },
+    {
+      "id": "quote",
+      "type": "textarea",
+      "label": "Frase em destaque",
+      "group": "Conteúdo",
+      "placeholder": "O que a pessoa disse, nas palavras dela."
+    },
+    {
+      "id": "name",
+      "type": "text",
+      "label": "Nome",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "detail",
+      "type": "text",
+      "label": "Detalhe",
+      "group": "Conteúdo",
+      "placeholder": "Cliente desde 2024"
+    },
+    {
+      "id": "rating",
+      "type": "number",
+      "label": "Nota",
+      "group": "Conteúdo",
+      "min": 0,
+      "max": 5,
+      "step": 1,
+      "default": 5
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "group": "Botões",
+      "default": "Quero o meu",
+      "help": "Vazio, o botão não aparece."
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão",
+      "group": "Botões",
+      "help": "Na landing page e no produto, vazio leva ao bloco de compra."
+    },
+    {
+      "id": "media_position",
+      "type": "select",
+      "label": "Vídeo à",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "left",
+          "label": "Esquerda"
+        },
+        {
+          "value": "right",
+          "label": "Direita"
+        }
+      ],
+      "default": "left",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "surface",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

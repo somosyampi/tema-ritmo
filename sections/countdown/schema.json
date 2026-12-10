@@ -1,0 +1,167 @@
+{
+  "name": "Contagem em tela cheia",
+  "icon": "clock",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "manual": "Este prazo é definido por você, e não pela loja. Use um prazo verdadeiro: prazo falso pode ser propaganda enganosa (Código de Defesa do Consumidor, art. 37).",
+  "settings": [
+    {
+      "id": "mode",
+      "type": "select",
+      "label": "Termina",
+      "group": "Prazo",
+      "options": [
+        {
+          "value": "daily",
+          "label": "Todo dia às 23:59"
+        },
+        {
+          "value": "date",
+          "label": "Numa data"
+        }
+      ],
+      "default": "date",
+      "display": "buttons"
+    },
+    {
+      "id": "ends_at",
+      "type": "datetime",
+      "label": "Data e hora do fim",
+      "group": "Prazo",
+      "visible_if": {
+        "mode": "date"
+      }
+    },
+    {
+      "id": "ended",
+      "type": "select",
+      "label": "Depois do fim",
+      "group": "Prazo",
+      "options": [
+        {
+          "value": "hide",
+          "label": "Some da página"
+        },
+        {
+          "value": "text",
+          "label": "Mostra um aviso"
+        }
+      ],
+      "default": "hide",
+      "display": "buttons",
+      "visible_if": {
+        "mode": "date"
+      }
+    },
+    {
+      "id": "ended_text",
+      "type": "text",
+      "label": "Aviso",
+      "group": "Prazo",
+      "default": "Oferta encerrada",
+      "visible_if": {
+        "mode": "date",
+        "ended": "text"
+      }
+    },
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Oferta por tempo limitado"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "A última chamada"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Condição especial até o fim da contagem."
+    },
+    {
+      "id": "timer_label",
+      "type": "text",
+      "label": "Texto sobre os números",
+      "group": "Conteúdo",
+      "default": "Termina em"
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "group": "Botões",
+      "default": "Aproveitar agora",
+      "help": "Vazio, o botão não aparece."
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão",
+      "group": "Botões",
+      "help": "Na landing page e no produto, vazio leva ao bloco de compra."
+    },
+    {
+      "id": "image",
+      "type": "image",
+      "label": "Imagem de fundo",
+      "group": "Estilo"
+    },
+    {
+      "id": "height",
+      "type": "select",
+      "label": "Altura",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "full",
+          "label": "Tela cheia"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "full",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "accent",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    }
+  ]
+}

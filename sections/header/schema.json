@@ -1,0 +1,71 @@
+{
+  "name": "Cabeçalho",
+  "icon": "header",
+  "pages": [],
+  "groups": [
+    "header"
+  ],
+  "static": true,
+  "settings": [
+    {
+      "id": "promotions",
+      "type": "boolean",
+      "label": "Promoções no menu",
+      "group": "Menu",
+      "default": true
+    },
+    {
+      "id": "pages",
+      "type": "boolean",
+      "label": "Páginas de atendimento no menu",
+      "group": "Menu",
+      "default": true,
+      "help": "O estilo do cabeçalho e do menu fica nas configurações do tema, para os estilos prontos o trocarem."
+    },
+    {
+      "id": "menu_text",
+      "type": "textarea",
+      "label": "Texto no menu em tela cheia",
+      "group": "Menu",
+      "default": "Frete para todo o Brasil e troca fácil.",
+      "help": "Uma frase curta no pé do menu. Vazio, não aparece."
+    },
+    {
+      "id": "search_placeholder",
+      "type": "text",
+      "label": "Texto do campo",
+      "group": "Busca",
+      "default": "O que você procura?"
+    },
+    {
+      "id": "search_complete",
+      "type": "boolean",
+      "label": "Sugestões enquanto digita",
+      "group": "Busca",
+      "default": true
+    },
+    {
+      "id": "search_popular",
+      "type": "boolean",
+      "label": "Mais buscados ao abrir a busca",
+      "group": "Busca",
+      "default": true,
+      "help": "Os termos que os clientes mais buscam na loja. Eles vêm das buscas feitas nela: numa loja nova, a lista começa vazia."
+    },
+    {
+      "id": "search_terms",
+      "type": "textarea",
+      "label": "Termos sugeridos",
+      "group": "Busca",
+      "placeholder": "Tênis de corrida\nVestido midi",
+      "help": "Um termo por linha. Aparecem ao abrir a busca, antes dos mais buscados."
+    },
+    {
+      "id": "search_title",
+      "type": "text",
+      "label": "Título das sugestões",
+      "group": "Busca",
+      "default": "Mais buscados"
+    }
+  ]
+}

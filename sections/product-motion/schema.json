@@ -1,0 +1,121 @@
+{
+  "name": "Em movimento",
+  "icon": "youtube",
+  "pages": [
+    "product",
+    "landing"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Em movimento"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Veja como ele se move",
+      "help": "O vídeo é o do cadastro do produto, no YouTube."
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "mode",
+      "type": "select",
+      "label": "O vídeo",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "click",
+          "label": "Toca no clique"
+        },
+        {
+          "value": "loop",
+          "label": "Toca sozinho, mudo"
+        }
+      ],
+      "default": "click",
+      "display": "buttons",
+      "help": "Sozinho, ele entra depois do carregamento e fica em loop, sem som."
+    },
+    {
+      "id": "width",
+      "type": "select",
+      "label": "Largura",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "full",
+          "label": "Tela cheia"
+        },
+        {
+          "value": "contained",
+          "label": "Contida"
+        }
+      ],
+      "default": "full",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "contrast",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "none",
+      "display": "buttons"
+    }
+  ]
+}

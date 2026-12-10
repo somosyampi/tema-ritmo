@@ -1,0 +1,132 @@
+{
+  "name": "Manifesto da oferta",
+  "icon": "text-cta",
+  "pages": [
+    "product",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "A oferta"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Feito para acompanhar cada passo. {produto} por {preco}, com entrega para todo o Brasil.",
+      "help": "{produto} dá lugar ao nome do produto e {preco}, ao preço de agora, em destaque. As palavras se acendem com a rolagem."
+    },
+    {
+      "id": "show_price",
+      "type": "boolean",
+      "label": "Preço com Pix e parcelas",
+      "group": "Conteúdo",
+      "default": true
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "group": "Botões",
+      "default": "Quero o meu",
+      "help": "Leva ao bloco de compra. Vazio, o botão não aparece."
+    },
+    {
+      "id": "size",
+      "type": "select",
+      "label": "Tamanho do texto",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        },
+        {
+          "value": "xl",
+          "label": "Gigante"
+        }
+      ],
+      "default": "l",
+      "display": "buttons"
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "left",
+          "label": "Esquerda"
+        },
+        {
+          "value": "center",
+          "label": "Centro"
+        }
+      ],
+      "default": "left",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "contrast",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "l",
+      "display": "buttons"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "name": "Ritmo",
+  "version": "1.0.0",
+  "model": 2,
+  "hosts": {
+    "frame": [
+      "https://www.youtube-nocookie.com"
+    ],
+    "img": [
+      "https://i.ytimg.com"
+    ]
+  },
+  "catalog": {
+    "description": "Cinematográfico e em movimento, para marcas de moda, beleza, esporte e bem-estar que vendem pela imagem: banner em tela cheia com vídeo, textos que se acendem com a rolagem, galeria que corre de lado e produto em palco, com a compra num cartão flutuante.",
+    "highlights": [
+      "Banner em tela cheia com vídeo do YouTube sem cookies e título que se revela",
+      "Animações ligadas à rolagem feitas em CSS, leves e paradas para quem pede",
+      "Manifesto que se acende, capítulos com imagem fixa e galeria que corre de lado",
+      "Produto em palco: fotos na altura da tela e compra num cartão flutuante",
+      "Pix, parcelas, cashback, kits e garantias perto do botão de compra",
+      "Landing pages com contagem em tela cheia, antes e depois e vídeo depoimento",
+      "Cabeçalho que some ao rolar, com o logo no centro ou numa barra lateral",
+      "Três estilos prontos: Cinema, Luz do dia e Duna"
+    ],
+    "segments": [
+      "moda",
+      "beleza",
+      "esporte",
+      "bem-estar"
+    ],
+    "features": [
+      "contagem-regressiva",
+      "lookbook",
+      "guia-de-tamanhos",
+      "antes-e-depois",
+      "video-no-banner",
+      "rotina-em-passos",
+      "tela-cheia",
+      "cabecalho-fixo",
+      "segunda-foto",
+      "perguntas-frequentes",
+      "filtros-sem-recarregar",
+      "busca-com-sugestoes",
+      "compra-rapida",
+      "formatos-de-carrinho",
+      "layouts-de-galeria",
+      "barra-de-compra-fixa",
+      "video-do-produto",
+      "cashback",
+      "preco-por-quantidade",
+      "compre-junto",
+      "avaliacoes-e-perguntas",
+      "estoque-baixo",
+      "depoimentos",
+      "landing-pages",
+      "estilos-prontos"
+    ],
+    "changes": [
+      "Primeira versão do tema, com animações ligadas à rolagem, a página de produto em palco e landing pages com seções novas de conversão."
+    ],
+    "demo": "https://tema-ritmo.yampi-store.com",
+    "images": [
+      {
+        "src": "catalogo/inicio-computador.webp",
+        "alt": "Página inicial no computador, com o banner em tela cheia, a arte da lente e o título em letras grandes"
+      },
+      {
+        "src": "catalogo/inicio-celular.webp",
+        "alt": "Página inicial no celular, com o banner em tela cheia e o título que se revela"
+      },
+      {
+        "src": "catalogo/produto-computador.webp",
+        "alt": "Página de produto no computador, com a foto em palco e o cartão de compra flutuante com Pix e parcelas"
+      },
+      {
+        "src": "catalogo/produto-celular.webp",
+        "alt": "Página de produto no celular, com as fotos de lado a lado e a barra de compra fixa"
+      },
+      {
+        "src": "catalogo/categoria-computador.webp",
+        "alt": "Categoria Bolsas no computador, com o título grande, as subcategorias e os cards com as informações sobre a foto"
+      },
+      {
+        "src": "catalogo/categoria-celular.webp",
+        "alt": "Categoria Bolsas no celular, com os filtros e a ordenação numa barra fixa"
+      },
+      {
+        "src": "catalogo/landing-computador.webp",
+        "alt": "Landing page no computador, com a contagem regressiva em blocos e a compra em palco"
+      },
+      {
+        "src": "catalogo/landing-celular.webp",
+        "alt": "Landing page no celular, com a contagem regressiva e a compra do produto"
+      }
+    ]
+  }
+}

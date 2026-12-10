@@ -1,0 +1,46 @@
+{
+  "name": "Barra de aviso",
+  "icon": "megaphone",
+  "pages": [],
+  "groups": [
+    "header"
+  ],
+  "settings": [
+    {
+      "id": "text",
+      "type": "text",
+      "label": "Texto",
+      "help": "Vazio, mostra o desconto no Pix e as parcelas sem juros da loja.",
+      "placeholder": "Frete grátis acima de R$ 299"
+    },
+    {
+      "id": "link",
+      "type": "url",
+      "label": "Link"
+    },
+    {
+      "id": "scroll",
+      "type": "boolean",
+      "label": "Texto correndo",
+      "default": false,
+      "help": "O texto corre de um lado a outro, repetido."
+    },
+    {
+      "id": "only_home",
+      "type": "boolean",
+      "label": "Só na página inicial",
+      "default": false
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Fundo",
+      "help": "Vazio, vale a cor da barra de aviso nas configurações do tema."
+    },
+    {
+      "id": "color",
+      "type": "color",
+      "label": "Texto"
+    }
+  ]
+}

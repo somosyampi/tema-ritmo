@@ -1,0 +1,161 @@
+{
+  "name": "Antes e depois",
+  "icon": "slider",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "before",
+      "type": "image",
+      "label": "Imagem do antes",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "after",
+      "type": "image",
+      "label": "Imagem do depois",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "before_label",
+      "type": "text",
+      "label": "Legenda do antes",
+      "group": "Conteúdo",
+      "default": "Antes"
+    },
+    {
+      "id": "after_label",
+      "type": "text",
+      "label": "Legenda do depois",
+      "group": "Conteúdo",
+      "default": "Depois"
+    },
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Antes e depois"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Veja a diferença"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Role a página e o depois aparece sobre o antes."
+    },
+    {
+      "id": "note",
+      "type": "text",
+      "label": "Observação",
+      "group": "Conteúdo",
+      "placeholder": "Resultado de uma cliente; pode variar de pessoa para pessoa.",
+      "help": "Para resultados que variam, diga isso aqui."
+    },
+    {
+      "id": "ratio",
+      "type": "select",
+      "label": "Formato",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "landscape",
+          "label": "Paisagem"
+        },
+        {
+          "value": "square",
+          "label": "Quadrado"
+        },
+        {
+          "value": "portrait",
+          "label": "Retrato"
+        }
+      ],
+      "default": "landscape",
+      "display": "buttons"
+    },
+    {
+      "id": "media_position",
+      "type": "select",
+      "label": "Imagem à",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "left",
+          "label": "Esquerda"
+        },
+        {
+          "value": "right",
+          "label": "Direita"
+        }
+      ],
+      "default": "left",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

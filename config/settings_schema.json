@@ -1,0 +1,1141 @@
+[
+  {
+    "id": "color_background",
+    "type": "color",
+    "label": "Fundo",
+    "group": "Cores",
+    "default": "#0B0B0C",
+    "css": "--c-bg"
+  },
+  {
+    "id": "color_surface",
+    "type": "color",
+    "label": "Superfície",
+    "group": "Cores",
+    "default": "#161618",
+    "help": "O palco das fotos de produto, dos campos e das seções em destaque.",
+    "css": "--c-surface"
+  },
+  {
+    "id": "color_text",
+    "type": "color",
+    "label": "Texto",
+    "group": "Cores",
+    "default": "#F4F1EA",
+    "css": "--c-text"
+  },
+  {
+    "id": "color_muted",
+    "type": "color",
+    "label": "Texto secundário",
+    "group": "Cores",
+    "default": "#A29E96",
+    "css": "--c-muted"
+  },
+  {
+    "id": "color_border",
+    "type": "color",
+    "label": "Linhas e divisórias",
+    "group": "Cores",
+    "default": "#2C2C30",
+    "css": "--c-border"
+  },
+  {
+    "id": "color_accent",
+    "type": "color",
+    "label": "Acento",
+    "group": "Cores",
+    "default": "#D92F27",
+    "help": "A luz do tema: barra de aviso, botões de compra, destaques e a arte sem foto.",
+    "css": "--c-accent"
+  },
+  {
+    "id": "color_on_accent",
+    "type": "color",
+    "label": "Texto sobre o acento",
+    "group": "Cores",
+    "default": "#FFFFFF",
+    "css": "--c-on-accent"
+  },
+  {
+    "id": "color_sale",
+    "type": "color",
+    "label": "Selo de desconto",
+    "group": "Cores",
+    "default": "#D92F27",
+    "css": "--c-sale"
+  },
+  {
+    "id": "color_sale_text",
+    "type": "color",
+    "label": "Texto do selo de desconto",
+    "group": "Cores",
+    "default": "#FFFFFF",
+    "css": "--c-sale-text"
+  },
+  {
+    "id": "color_save",
+    "type": "color",
+    "label": "Economia e cashback",
+    "group": "Cores",
+    "default": "#5FCB8A",
+    "css": "--c-save"
+  },
+  {
+    "id": "color_scheme",
+    "type": "select",
+    "label": "Campos e barras do navegador",
+    "group": "Cores",
+    "display": "buttons",
+    "options": [
+      {
+        "value": "dark",
+        "label": "Escuros"
+      },
+      {
+        "value": "light",
+        "label": "Claros"
+      }
+    ],
+    "default": "dark",
+    "help": "Acompanhe o fundo: escuros num tema escuro.",
+    "css": "--color-scheme"
+  },
+  {
+    "id": "button_background",
+    "type": "color",
+    "label": "Botão principal",
+    "group": "Botões",
+    "help": "Vazio, vale o acento.",
+    "css": "--c-button"
+  },
+  {
+    "id": "button_text",
+    "type": "color",
+    "label": "Texto do botão principal",
+    "group": "Botões",
+    "css": "--c-button-text"
+  },
+  {
+    "id": "button_secondary",
+    "type": "color",
+    "label": "Botão de contorno",
+    "group": "Botões",
+    "css": "--c-button-2"
+  },
+  {
+    "id": "button_shape",
+    "type": "select",
+    "label": "Formato",
+    "group": "Botões",
+    "display": "buttons",
+    "options": [
+      {
+        "value": "0px",
+        "label": "Reto"
+      },
+      {
+        "value": "8px",
+        "label": "Suave"
+      },
+      {
+        "value": "999px",
+        "label": "Cápsula"
+      }
+    ],
+    "default": "0px",
+    "css": "--button-radius"
+  },
+  {
+    "id": "button_case",
+    "type": "select",
+    "label": "Letras",
+    "group": "Botões",
+    "display": "buttons",
+    "options": [
+      {
+        "value": "none",
+        "label": "Normais"
+      },
+      {
+        "value": "uppercase",
+        "label": "Maiúsculas"
+      }
+    ],
+    "default": "uppercase",
+    "css": "--button-case"
+  },
+  {
+    "id": "header_background",
+    "type": "color",
+    "label": "Fundo do cabeçalho",
+    "group": "Cabeçalho, rodapé e aviso",
+    "css": "--c-header"
+  },
+  {
+    "id": "header_text",
+    "type": "color",
+    "label": "Texto do cabeçalho",
+    "group": "Cabeçalho, rodapé e aviso",
+    "css": "--c-header-text"
+  },
+  {
+    "id": "footer_background",
+    "type": "color",
+    "label": "Fundo do rodapé",
+    "group": "Cabeçalho, rodapé e aviso",
+    "css": "--c-footer"
+  },
+  {
+    "id": "footer_text",
+    "type": "color",
+    "label": "Texto do rodapé",
+    "group": "Cabeçalho, rodapé e aviso",
+    "css": "--c-footer-text"
+  },
+  {
+    "id": "announcement_background",
+    "type": "color",
+    "label": "Fundo da barra de aviso",
+    "group": "Cabeçalho, rodapé e aviso",
+    "css": "--c-notice"
+  },
+  {
+    "id": "announcement_text",
+    "type": "color",
+    "label": "Texto da barra de aviso",
+    "group": "Cabeçalho, rodapé e aviso",
+    "css": "--c-notice-text"
+  },
+  {
+    "id": "font_heading",
+    "type": "select",
+    "label": "Fonte dos títulos",
+    "group": "Tipografia",
+    "options": [
+      {
+        "value": "\"Epilogue\",\"Epilogue Fallback\"",
+        "label": "Epilogue"
+      },
+      {
+        "value": "\"Hanken Grotesk\",\"Hanken Grotesk Fallback\"",
+        "label": "Hanken Grotesk"
+      },
+      {
+        "value": "\"Spectral\",\"Spectral Fallback\"",
+        "label": "Spectral (serifada)"
+      },
+      {
+        "value": "system-ui,-apple-system,\"Segoe UI\",Roboto",
+        "label": "Fonte do sistema"
+      }
+    ],
+    "default": "\"Epilogue\",\"Epilogue Fallback\"",
+    "css": "--font-heading"
+  },
+  {
+    "id": "font_body",
+    "type": "select",
+    "label": "Fonte do texto",
+    "group": "Tipografia",
+    "options": [
+      {
+        "value": "\"Hanken Grotesk\",\"Hanken Grotesk Fallback\"",
+        "label": "Hanken Grotesk"
+      },
+      {
+        "value": "\"Epilogue\",\"Epilogue Fallback\"",
+        "label": "Epilogue"
+      },
+      {
+        "value": "\"Spectral\",\"Spectral Fallback\"",
+        "label": "Spectral (serifada)"
+      },
+      {
+        "value": "system-ui,-apple-system,\"Segoe UI\",Roboto",
+        "label": "Fonte do sistema"
+      }
+    ],
+    "default": "\"Hanken Grotesk\",\"Hanken Grotesk Fallback\"",
+    "help": "Epilogue, Hanken Grotesk e Spectral vêm com o tema; a do sistema não pesa nada no carregamento.",
+    "css": "--font-body"
+  },
+  {
+    "id": "heading_scale",
+    "type": "number",
+    "label": "Tamanho dos títulos (%)",
+    "group": "Tipografia",
+    "min": 75,
+    "max": 130,
+    "step": 5,
+    "default": 100,
+    "css": "--heading-scale"
+  },
+  {
+    "id": "heading_weight",
+    "type": "select",
+    "label": "Peso dos títulos",
+    "group": "Tipografia",
+    "options": [
+      {
+        "value": 400,
+        "label": "Regular"
+      },
+      {
+        "value": 500,
+        "label": "Médio"
+      },
+      {
+        "value": 600,
+        "label": "Seminegrito"
+      },
+      {
+        "value": 700,
+        "label": "Negrito"
+      },
+      {
+        "value": 800,
+        "label": "Extranegrito"
+      },
+      {
+        "value": 900,
+        "label": "Preto"
+      }
+    ],
+    "default": 800,
+    "css": "--heading-weight"
+  },
+  {
+    "id": "heading_tracking",
+    "type": "number",
+    "label": "Espaço entre as letras dos títulos",
+    "group": "Tipografia",
+    "min": -6,
+    "max": 4,
+    "step": 1,
+    "default": -4,
+    "help": "Negativo junta as letras, como nos letreiros.",
+    "css": "--heading-tracking"
+  },
+  {
+    "id": "heading_case",
+    "type": "select",
+    "label": "Letras dos títulos",
+    "group": "Tipografia",
+    "display": "buttons",
+    "options": [
+      {
+        "value": "none",
+        "label": "Normais"
+      },
+      {
+        "value": "uppercase",
+        "label": "Maiúsculas"
+      }
+    ],
+    "default": "uppercase",
+    "css": "--heading-case"
+  },
+  {
+    "id": "body_size",
+    "type": "number",
+    "label": "Tamanho do texto (px)",
+    "group": "Tipografia",
+    "min": 14,
+    "max": 19,
+    "step": 1,
+    "default": 16,
+    "css": "--body-size"
+  },
+  {
+    "id": "body_weight",
+    "type": "select",
+    "label": "Peso do texto",
+    "group": "Tipografia",
+    "display": "buttons",
+    "options": [
+      {
+        "value": 300,
+        "label": "Leve"
+      },
+      {
+        "value": 400,
+        "label": "Regular"
+      },
+      {
+        "value": 500,
+        "label": "Médio"
+      }
+    ],
+    "default": 400,
+    "css": "--body-weight"
+  },
+  {
+    "id": "body_leading",
+    "type": "number",
+    "label": "Altura da linha do texto (%)",
+    "group": "Tipografia",
+    "min": 130,
+    "max": 190,
+    "step": 5,
+    "default": 160,
+    "css": "--body-leading"
+  },
+  {
+    "id": "label_case",
+    "type": "select",
+    "label": "Rótulos e sobretítulos",
+    "group": "Tipografia",
+    "display": "buttons",
+    "options": [
+      {
+        "value": "none",
+        "label": "Normais"
+      },
+      {
+        "value": "uppercase",
+        "label": "Maiúsculas"
+      }
+    ],
+    "default": "uppercase",
+    "css": "--label-case"
+  },
+  {
+    "id": "page_layout",
+    "type": "select",
+    "label": "Largura da página",
+    "group": "Layout",
+    "display": "buttons",
+    "options": [
+      {
+        "value": "contained",
+        "label": "Contida"
+      },
+      {
+        "value": "full",
+        "label": "Tela cheia"
+      }
+    ],
+    "default": "full",
+    "help": "Na tela cheia, as vitrines ganham mais colunas e os banners vão até a borda."
+  },
+  {
+    "id": "page_width",
+    "type": "number",
+    "label": "Largura máxima do conteúdo (px)",
+    "group": "Layout",
+    "min": 1080,
+    "max": 1680,
+    "step": 20,
+    "default": 1440,
+    "css": "--page-width",
+    "visible_if": {
+      "page_layout": "contained"
+    }
+  },
+  {
+    "id": "spacing",
+    "type": "select",
+    "label": "Espaço entre as seções",
+    "group": "Layout",
+    "display": "buttons",
+    "options": [
+      {
+        "value": "0.7",
+        "label": "Compacto"
+      },
+      {
+        "value": "1",
+        "label": "Confortável"
+      },
+      {
+        "value": "1.35",
+        "label": "Amplo"
+      }
+    ],
+    "default": "1",
+    "css": "--space"
+  },
+  {
+    "id": "radius",
+    "type": "number",
+    "label": "Cantos (px)",
+    "group": "Layout",
+    "min": 0,
+    "max": 28,
+    "step": 2,
+    "default": 0,
+    "help": "Zero deixa tudo reto, como um quadro de cinema.",
+    "css": "--radius"
+  },
+  {
+    "id": "motion",
+    "type": "select",
+    "label": "Movimento",
+    "group": "Layout",
+    "display": "buttons",
+    "options": [
+      {
+        "value": "on",
+        "label": "Com a rolagem"
+      },
+      {
+        "value": "off",
+        "label": "Parado"
+      }
+    ],
+    "default": "on",
+    "help": "Com a rolagem, títulos se revelam, fotos aproximam e faixas correm. Quem pede menos movimento no aparelho vê tudo parado."
+  },
+  {
+    "id": "header_style",
+    "type": "select",
+    "label": "Cabeçalho",
+    "group": "Cabeçalho e menu",
+    "display": "images",
+    "options": [
+      {
+        "value": "cinema",
+        "label": "Some ao rolar",
+        "image": "/editor/cabecalho-cinema.svg"
+      },
+      {
+        "value": "center",
+        "label": "Logo no centro",
+        "image": "/editor/cabecalho-centro.svg"
+      },
+      {
+        "value": "side",
+        "label": "Barra lateral",
+        "image": "/editor/cabecalho-lateral.svg"
+      }
+    ],
+    "default": "cinema",
+    "help": "Some ao rolar: o cabeçalho sai ao descer a página e volta ao subir. Barra lateral: no computador, ele vira uma coluna fina à esquerda."
+  },
+  {
+    "id": "header_sticky",
+    "type": "boolean",
+    "label": "Fixo ao rolar",
+    "group": "Cabeçalho e menu",
+    "default": true
+  },
+  {
+    "id": "header_transparent",
+    "type": "boolean",
+    "label": "Transparente sobre o banner principal",
+    "group": "Cabeçalho e menu",
+    "default": true,
+    "help": "Quando a página começa pelo banner principal."
+  },
+  {
+    "id": "menu_style",
+    "type": "select",
+    "label": "Menu",
+    "group": "Cabeçalho e menu",
+    "display": "buttons",
+    "options": [
+      {
+        "value": "fullscreen",
+        "label": "Tela cheia"
+      },
+      {
+        "value": "drawer",
+        "label": "Gaveta"
+      }
+    ],
+    "default": "fullscreen",
+    "help": "Tela cheia: as categorias entram em letras grandes, uma a uma."
+  },
+  {
+    "id": "hero_style",
+    "type": "select",
+    "label": "Banner principal",
+    "group": "Banner principal",
+    "display": "images",
+    "options": [
+      {
+        "value": "cinema",
+        "label": "Tela cheia",
+        "image": "/editor/banner-cinema.svg"
+      },
+      {
+        "value": "frame",
+        "label": "Moldura que abre",
+        "image": "/editor/banner-moldura.svg"
+      },
+      {
+        "value": "marquee",
+        "label": "Letreiro",
+        "image": "/editor/banner-letreiro.svg"
+      }
+    ],
+    "default": "cinema",
+    "help": "Moldura que abre: a imagem começa emoldurada e ocupa a tela com a rolagem. Letreiro: o título corre de um lado a outro."
+  },
+  {
+    "id": "footer_style",
+    "type": "select",
+    "label": "Rodapé",
+    "group": "Rodapé",
+    "display": "buttons",
+    "options": [
+      {
+        "value": "marquee",
+        "label": "Nome em letreiro"
+      },
+      {
+        "value": "credits",
+        "label": "Créditos"
+      },
+      {
+        "value": "columns",
+        "label": "Colunas"
+      }
+    ],
+    "default": "marquee"
+  },
+  {
+    "id": "card_style",
+    "type": "select",
+    "label": "Card de produto",
+    "group": "Card de produto",
+    "display": "images",
+    "options": [
+      {
+        "value": "overlay",
+        "label": "Informações sobre a foto",
+        "image": "/editor/card-sobreposto.svg"
+      },
+      {
+        "value": "caption",
+        "label": "Legenda embaixo",
+        "image": "/editor/card-legenda.svg"
+      },
+      {
+        "value": "poster",
+        "label": "Cartaz",
+        "image": "/editor/card-cartaz.svg"
+      }
+    ],
+    "default": "overlay",
+    "help": "Sobre a foto: o nome e a compra aparecem ao passar o mouse; no celular, ficam embaixo."
+  },
+  {
+    "id": "card_ratio",
+    "type": "select",
+    "label": "Formato da foto",
+    "group": "Card de produto",
+    "display": "buttons",
+    "options": [
+      {
+        "value": "4 / 5",
+        "label": "Retrato"
+      },
+      {
+        "value": "3 / 4",
+        "label": "Alto"
+      },
+      {
+        "value": "1 / 1",
+        "label": "Quadrado"
+      },
+      {
+        "value": "2 / 3",
+        "label": "Cartaz"
+      }
+    ],
+    "default": "4 / 5",
+    "css": "--card-ratio"
+  },
+  {
+    "id": "card_fit",
+    "type": "select",
+    "label": "Ajuste da foto",
+    "group": "Card de produto",
+    "display": "buttons",
+    "options": [
+      {
+        "value": "contain",
+        "label": "Inteira"
+      },
+      {
+        "value": "cover",
+        "label": "Preenche"
+      }
+    ],
+    "default": "contain",
+    "help": "Inteira mostra o produto todo; preenche corta as bordas para cobrir o card.",
+    "css": "--card-fit"
+  },
+  {
+    "id": "card_padding",
+    "type": "number",
+    "label": "Respiro da foto inteira (%)",
+    "group": "Card de produto",
+    "min": 0,
+    "max": 16,
+    "step": 1,
+    "default": 8,
+    "css": "--card-padding",
+    "visible_if": {
+      "card_fit": "contain"
+    }
+  },
+  {
+    "id": "card_hover",
+    "type": "boolean",
+    "label": "Segunda foto ao passar o mouse",
+    "group": "Card de produto",
+    "default": true
+  },
+  {
+    "id": "card_discount",
+    "type": "select",
+    "label": "Selo de desconto",
+    "group": "Card de produto",
+    "display": "buttons",
+    "options": [
+      {
+        "value": "inline-flex",
+        "label": "Mostrar"
+      },
+      {
+        "value": "none",
+        "label": "Esconder"
+      }
+    ],
+    "default": "inline-flex",
+    "css": "--card-discount"
+  },
+  {
+    "id": "card_flags",
+    "type": "select",
+    "label": "Selos do produto",
+    "group": "Card de produto",
+    "display": "buttons",
+    "options": [
+      {
+        "value": "flex",
+        "label": "Mostrar"
+      },
+      {
+        "value": "none",
+        "label": "Esconder"
+      }
+    ],
+    "default": "flex",
+    "css": "--card-flags"
+  },
+  {
+    "id": "card_rating",
+    "type": "select",
+    "label": "Nota das avaliações",
+    "group": "Card de produto",
+    "display": "buttons",
+    "options": [
+      {
+        "value": "inline-flex",
+        "label": "Mostrar"
+      },
+      {
+        "value": "none",
+        "label": "Esconder"
+      }
+    ],
+    "default": "inline-flex",
+    "css": "--card-rating"
+  },
+  {
+    "id": "card_pix",
+    "type": "boolean",
+    "label": "Preço no Pix",
+    "group": "Card de produto",
+    "default": true,
+    "help": "Quando a loja dá desconto no Pix."
+  },
+  {
+    "id": "card_installments",
+    "type": "boolean",
+    "label": "Parcelas",
+    "group": "Card de produto",
+    "default": true
+  },
+  {
+    "id": "quick_buy",
+    "type": "boolean",
+    "label": "Compra rápida",
+    "group": "Card de produto",
+    "default": true,
+    "help": "No produto sem variações, um botão põe o produto no carrinho sem sair da vitrine."
+  },
+  {
+    "id": "categories_style",
+    "type": "select",
+    "label": "Lista de categorias",
+    "group": "Categorias",
+    "display": "buttons",
+    "options": [
+      {
+        "value": "list",
+        "label": "Nomes grandes"
+      },
+      {
+        "value": "reel",
+        "label": "Quadros em fila"
+      },
+      {
+        "value": "tiles",
+        "label": "Mosaico"
+      }
+    ],
+    "default": "list",
+    "help": "Nomes grandes: a capa da categoria aparece ao passar o mouse."
+  },
+  {
+    "id": "product_layout",
+    "type": "select",
+    "label": "Página de produto",
+    "group": "Página de produto",
+    "display": "images",
+    "options": [
+      {
+        "value": "stage",
+        "label": "Palco com painel flutuante",
+        "image": "/editor/produto-palco.svg"
+      },
+      {
+        "value": "split",
+        "label": "Clássico",
+        "image": "/editor/produto-classico.svg"
+      },
+      {
+        "value": "strip",
+        "label": "Galeria horizontal",
+        "image": "/editor/produto-faixa.svg"
+      }
+    ],
+    "default": "stage",
+    "help": "Palco: as fotos ocupam a altura da tela e a compra flutua num cartão ao lado."
+  },
+  {
+    "id": "product_gallery",
+    "type": "select",
+    "label": "Fotos do produto",
+    "group": "Página de produto",
+    "display": "buttons",
+    "options": [
+      {
+        "value": "stack",
+        "label": "Empilhadas"
+      },
+      {
+        "value": "mosaic",
+        "label": "Mosaico"
+      },
+      {
+        "value": "thumbs",
+        "label": "Com miniaturas"
+      }
+    ],
+    "default": "stack",
+    "help": "Na galeria horizontal, as fotos sempre correm de lado.",
+    "visible_if": {
+      "product_layout": [
+        "stage",
+        "split"
+      ]
+    }
+  },
+  {
+    "id": "listing_filters",
+    "type": "select",
+    "label": "Filtros",
+    "group": "Vitrine e busca",
+    "options": [
+      {
+        "value": "overlay",
+        "label": "Em tela cheia"
+      },
+      {
+        "value": "sidebar",
+        "label": "Na lateral"
+      },
+      {
+        "value": "bar",
+        "label": "Numa barra no topo"
+      },
+      {
+        "value": "hidden",
+        "label": "Sem filtros"
+      }
+    ],
+    "default": "overlay"
+  },
+  {
+    "id": "logo_width",
+    "type": "number",
+    "label": "Largura do logo (px)",
+    "group": "Logo",
+    "min": 60,
+    "max": 260,
+    "step": 10,
+    "default": 120,
+    "css": "--logo-width"
+  },
+  {
+    "id": "logo_filter",
+    "type": "select",
+    "label": "Cor do logo no cabeçalho",
+    "group": "Logo",
+    "display": "buttons",
+    "options": [
+      {
+        "value": "none",
+        "label": "Original"
+      },
+      {
+        "value": "brightness(0) invert(1)",
+        "label": "Branco"
+      },
+      {
+        "value": "brightness(0)",
+        "label": "Preto"
+      }
+    ],
+    "default": "none",
+    "help": "Para um logo escuro sobre o cabeçalho escuro, ou o contrário.",
+    "css": "--logo-filter"
+  },
+  {
+    "id": "footer_logo_filter",
+    "type": "select",
+    "label": "Cor do logo no rodapé",
+    "group": "Logo",
+    "display": "buttons",
+    "options": [
+      {
+        "value": "none",
+        "label": "Original"
+      },
+      {
+        "value": "brightness(0) invert(1)",
+        "label": "Branco"
+      },
+      {
+        "value": "brightness(0)",
+        "label": "Preto"
+      }
+    ],
+    "default": "none",
+    "css": "--footer-logo-filter"
+  },
+  {
+    "id": "cart_layout",
+    "type": "select",
+    "label": "Carrinho",
+    "group": "Carrinho",
+    "display": "buttons",
+    "options": [
+      {
+        "value": "drawer",
+        "label": "Gaveta"
+      },
+      {
+        "value": "fullscreen",
+        "label": "Tela cheia"
+      },
+      {
+        "value": "dropdown",
+        "label": "Sob o ícone"
+      }
+    ],
+    "default": "drawer"
+  },
+  {
+    "id": "cart_item_savings",
+    "type": "boolean",
+    "label": "Economia em cada item",
+    "group": "Carrinho",
+    "default": false
+  },
+  {
+    "id": "cart_savings",
+    "type": "boolean",
+    "label": "Economia total",
+    "group": "Carrinho",
+    "default": true
+  },
+  {
+    "id": "cart_empty_text",
+    "type": "richtext",
+    "label": "Texto do carrinho vazio",
+    "group": "Carrinho",
+    "default": [
+      {
+        "type": "paragraph",
+        "children": [
+          {
+            "text": "A próxima cena começa com o que você escolher."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cart_empty_button",
+    "type": "text",
+    "label": "Botão do carrinho vazio",
+    "group": "Carrinho",
+    "default": "Ver os lançamentos",
+    "help": "Vazio, o botão não aparece."
+  },
+  {
+    "id": "cart_empty_link",
+    "type": "url",
+    "label": "Link do botão do carrinho vazio",
+    "group": "Carrinho",
+    "default": "/"
+  },
+  {
+    "id": "lp_style",
+    "type": "select",
+    "label": "Estilo das seções",
+    "group": "Landing page",
+    "display": "buttons",
+    "options": [
+      {
+        "value": "cinema",
+        "label": "Cinema"
+      },
+      {
+        "value": "clean",
+        "label": "Limpo"
+      },
+      {
+        "value": "bold",
+        "label": "Acento"
+      }
+    ],
+    "default": "cinema",
+    "help": "Vale para as seções do kit de conversão (compra, contagem, garantias, avaliações e perguntas)."
+  },
+  {
+    "id": "lp_offer",
+    "type": "select",
+    "label": "Bloco de compra",
+    "group": "Landing page",
+    "display": "buttons",
+    "options": [
+      {
+        "value": "stage",
+        "label": "Palco"
+      },
+      {
+        "value": "split",
+        "label": "Lado a lado"
+      },
+      {
+        "value": "center",
+        "label": "Centralizado"
+      }
+    ],
+    "default": "stage"
+  },
+  {
+    "id": "lp_countdown",
+    "type": "select",
+    "label": "Contagem regressiva",
+    "group": "Landing page",
+    "display": "buttons",
+    "options": [
+      {
+        "value": "strip",
+        "label": "Faixa"
+      },
+      {
+        "value": "blocks",
+        "label": "Blocos"
+      },
+      {
+        "value": "split",
+        "label": "Título ao lado"
+      }
+    ],
+    "default": "blocks"
+  },
+  {
+    "id": "lp_guarantees",
+    "type": "select",
+    "label": "Garantias",
+    "group": "Landing page",
+    "display": "buttons",
+    "options": [
+      {
+        "value": "row",
+        "label": "Em linha"
+      },
+      {
+        "value": "cards",
+        "label": "Cartões"
+      },
+      {
+        "value": "seal",
+        "label": "Com selo"
+      }
+    ],
+    "default": "seal"
+  },
+  {
+    "id": "lp_reviews",
+    "type": "select",
+    "label": "Avaliações",
+    "group": "Landing page",
+    "display": "buttons",
+    "options": [
+      {
+        "value": "wall",
+        "label": "Mural"
+      },
+      {
+        "value": "list",
+        "label": "Lista"
+      }
+    ],
+    "default": "wall"
+  },
+  {
+    "id": "lp_button",
+    "type": "color",
+    "label": "Botão de compra",
+    "group": "Landing page",
+    "help": "Vazio, vale a cor do botão principal.",
+    "css": "--c-lp-button"
+  },
+  {
+    "id": "lp_button_text",
+    "type": "color",
+    "label": "Texto do botão de compra",
+    "group": "Landing page",
+    "css": "--c-lp-button-text"
+  },
+  {
+    "id": "lp_bar",
+    "type": "select",
+    "label": "Barra de compra fixa",
+    "group": "Landing page",
+    "display": "buttons",
+    "options": [
+      {
+        "value": "full",
+        "label": "Barra inteira"
+      },
+      {
+        "value": "pill",
+        "label": "Cápsula"
+      }
+    ],
+    "default": "full",
+    "help": "O formato da seção Barra de compra fixa, na landing page e no produto."
+  }
+]

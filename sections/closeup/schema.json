@@ -1,0 +1,156 @@
+{
+  "name": "Detalhe em close",
+  "icon": "image-banner-marketing",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "product",
+      "type": "product",
+      "label": "Produto",
+      "group": "Conteúdo",
+      "help": "Com um produto, a seção mostra a foto, o preço e o link dele."
+    },
+    {
+      "id": "image",
+      "type": "image",
+      "label": "Imagem",
+      "group": "Conteúdo",
+      "help": "Vale no lugar da foto do produto. Sem as duas, aparece a arte do tema; na página de produto, a foto dele."
+    },
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Detalhe em close"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Olhe de perto"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Os detalhes que fazem a diferença aparecem quando você chega mais perto."
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "group": "Botões",
+      "default": "Ver de perto",
+      "help": "Vazio, o botão não aparece."
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão",
+      "group": "Botões",
+      "help": "Vazio, leva ao produto escolhido."
+    },
+    {
+      "id": "zoom",
+      "type": "select",
+      "label": "Aproximação",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "s",
+          "label": "Leve"
+        },
+        {
+          "value": "m",
+          "label": "Média"
+        },
+        {
+          "value": "l",
+          "label": "Forte"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    },
+    {
+      "id": "text_position",
+      "type": "select",
+      "label": "Texto",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "side",
+          "label": "Ao lado"
+        },
+        {
+          "value": "over",
+          "label": "Sobre a imagem"
+        }
+      ],
+      "default": "side",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

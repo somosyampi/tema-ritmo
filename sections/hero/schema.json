@@ -1,0 +1,213 @@
+{
+  "name": "Banner principal",
+  "icon": "principal-banner",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "banners",
+      "type": "banners",
+      "label": "Banners",
+      "max": 5,
+      "group": "Mídia",
+      "help": "Com mais de um, eles passam de lado. Sem banner nem vídeo, aparece a arte do tema."
+    },
+    {
+      "id": "video",
+      "type": "url",
+      "label": "Vídeo de fundo (YouTube)",
+      "group": "Mídia",
+      "help": "Toca mudo e em loop, sem cookies, depois que a página carrega. O banner fica como capa enquanto o vídeo não entra."
+    },
+    {
+      "id": "video_mobile",
+      "type": "boolean",
+      "label": "Vídeo também no celular",
+      "group": "Mídia",
+      "default": false,
+      "help": "Desligado, o celular mostra só o banner, e o carregamento fica mais leve."
+    },
+    {
+      "id": "art",
+      "type": "select",
+      "label": "Arte sem foto",
+      "group": "Mídia",
+      "options": [
+        {
+          "value": "1",
+          "label": "Lente"
+        },
+        {
+          "value": "2",
+          "label": "Feixe de luz"
+        },
+        {
+          "value": "3",
+          "label": "Faixas"
+        },
+        {
+          "value": "4",
+          "label": "Horizonte"
+        }
+      ],
+      "default": "1"
+    },
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Nova coleção"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Feito para o seu ritmo",
+      "help": "As palavras sobem uma a uma quando a página abre."
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Lançamentos pensados para acompanhar cada movimento do seu dia."
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "group": "Botões",
+      "default": "Ver lançamentos",
+      "help": "Vazio, o botão não aparece."
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão",
+      "group": "Botões",
+      "help": "Vazio, leva à primeira categoria da loja."
+    },
+    {
+      "id": "cta2_label",
+      "type": "text",
+      "label": "Texto do segundo botão",
+      "group": "Botões",
+      "help": "Um botão de contorno, ao lado do primeiro."
+    },
+    {
+      "id": "cta2_link",
+      "type": "url",
+      "label": "Link do segundo botão",
+      "group": "Botões"
+    },
+    {
+      "id": "height",
+      "type": "select",
+      "label": "Altura",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "full",
+          "label": "Tela cheia"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        },
+        {
+          "value": "m",
+          "label": "Média"
+        }
+      ],
+      "default": "full",
+      "display": "buttons"
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Texto",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "left",
+          "label": "À esquerda"
+        },
+        {
+          "value": "center",
+          "label": "No centro"
+        }
+      ],
+      "default": "left",
+      "display": "buttons"
+    },
+    {
+      "id": "position",
+      "type": "select",
+      "label": "Posição do texto",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "bottom",
+          "label": "Embaixo"
+        },
+        {
+          "value": "middle",
+          "label": "No meio"
+        }
+      ],
+      "default": "bottom",
+      "display": "buttons"
+    },
+    {
+      "id": "overlay",
+      "type": "number",
+      "label": "Escurecer a imagem (%)",
+      "group": "Layout",
+      "min": 0,
+      "max": 80,
+      "step": 5,
+      "default": 35,
+      "help": "Mais escura, o texto claro fica legível sobre fotos claras."
+    },
+    {
+      "id": "scroll_cue",
+      "type": "boolean",
+      "label": "Indicador de rolagem",
+      "group": "Layout",
+      "default": true
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    }
+  ]
+}

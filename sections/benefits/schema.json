@@ -1,0 +1,170 @@
+{
+  "name": "Benefícios em sequência",
+  "icon": "text-banners",
+  "pages": [
+    "landing",
+    "product",
+    "home"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Por que escolher"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Feito para o seu dia a dia"
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Benefícios",
+      "group": "Conteúdo",
+      "max": 6,
+      "help": "A foto fica parada enquanto cada benefício passa ao lado. Sem imagem, valem as fotos do produto, na ordem do cadastro.",
+      "fields": [
+        {
+          "id": "image",
+          "type": "image",
+          "label": "Imagem"
+        },
+        {
+          "id": "eyebrow",
+          "type": "text",
+          "label": "Sobretítulo"
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "label": "Título"
+        },
+        {
+          "id": "text",
+          "type": "textarea",
+          "label": "Texto"
+        },
+        {
+          "id": "cta_label",
+          "type": "text",
+          "label": "Texto do botão"
+        },
+        {
+          "id": "cta_link",
+          "type": "url",
+          "label": "Link do botão"
+        }
+      ],
+      "default": [
+        {
+          "eyebrow": "Conforto",
+          "title": "Acompanha você o dia todo",
+          "text": "Pensado para ir do primeiro ao último compromisso sem incomodar."
+        },
+        {
+          "eyebrow": "Acabamento",
+          "title": "Detalhe que se vê de perto",
+          "text": "Cada peça é revisada antes de chegar até você."
+        },
+        {
+          "eyebrow": "Sem risco",
+          "title": "Compre com tranquilidade",
+          "text": "Pagamento seguro e 7 dias para desistir da compra depois de receber."
+        }
+      ]
+    },
+    {
+      "id": "media_position",
+      "type": "select",
+      "label": "Imagem à",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "left",
+          "label": "Esquerda"
+        },
+        {
+          "value": "right",
+          "label": "Direita"
+        }
+      ],
+      "default": "right",
+      "display": "buttons"
+    },
+    {
+      "id": "fit",
+      "type": "select",
+      "label": "Ajuste da imagem",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "cover",
+          "label": "Preenche"
+        },
+        {
+          "value": "contain",
+          "label": "Inteira"
+        }
+      ],
+      "default": "contain",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "surface",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "sections": [
+    {
+      "id": "contagem",
+      "type": "kit-countdown",
+      "settings": {
+        "mode": "date",
+        "title": "A oferta termina em"
+      }
+    },
+    {
+      "id": "compra",
+      "type": "kit-offer"
+    },
+    {
+      "id": "faixa",
+      "type": "ticker"
+    },
+    {
+      "id": "oferta",
+      "type": "offer-manifesto"
+    },
+    {
+      "id": "beneficios",
+      "type": "benefits"
+    },
+    {
+      "id": "garantias",
+      "type": "kit-guarantees",
+      "settings": {
+        "title": "Compra sem susto",
+        "items": [
+          {
+            "icon": "truck",
+            "title": "Entrega para todo o Brasil",
+            "text": "O frete e o prazo aparecem no checkout, a partir do seu CEP."
+          },
+          {
+            "icon": "return",
+            "title": "7 dias para desistir",
+            "text": "Depois de receber, você pode desistir da compra, como manda o Código de Defesa do Consumidor."
+          },
+          {
+            "icon": "lock",
+            "title": "Pagamento seguro",
+            "text": "Pix, cartão ou boleto, com os seus dados protegidos do começo ao fim."
+          }
+        ]
+      }
+    },
+    {
+      "id": "avaliacoes",
+      "type": "kit-reviews",
+      "settings": {
+        "title": "Quem comprou, aprovou"
+      }
+    },
+    {
+      "id": "detalhes",
+      "type": "product-closeups"
+    },
+    {
+      "id": "duvidas",
+      "type": "kit-faq",
+      "settings": {
+        "title": "Perguntas frequentes",
+        "items": [
+          {
+            "question": "Qual é o prazo de entrega?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "O prazo e o frete são calculados no checkout, a partir do seu CEP."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "question": "Posso trocar ou devolver?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Sim. Você tem 7 dias depois de receber o pedido para desistir da compra."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "question": "Como pago com Pix?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Escolha o Pix no checkout: o código aparece na hora, e o pedido é confirmado assim que o pagamento cai."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "barra",
+      "type": "buy-bar"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "name": "Tabela de medidas",
+  "icon": "document-lines",
+  "pages": [
+    "product",
+    "landing"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Guia de medidas"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Encontre o seu tamanho"
+    },
+    {
+      "id": "text",
+      "type": "richtext",
+      "label": "Como medir",
+      "group": "Conteúdo",
+      "default": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Meça com uma fita métrica, sem apertar, e compare com a tabela. Entre dois tamanhos, escolha o maior."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "columns",
+      "type": "text",
+      "label": "Colunas",
+      "group": "Tabela",
+      "default": "Tamanho, Busto (cm), Cintura (cm), Quadril (cm)",
+      "help": "Os nomes das colunas, separados por vírgula."
+    },
+    {
+      "id": "rows",
+      "type": "list",
+      "label": "Linhas",
+      "group": "Tabela",
+      "max": 20,
+      "help": "Uma linha por tamanho, com os valores separados por vírgula, na ordem das colunas. Use as medidas reais das suas peças.",
+      "fields": [
+        {
+          "id": "cells",
+          "type": "text",
+          "label": "Valores",
+          "placeholder": "P, 84-88, 66-70, 92-96"
+        }
+      ]
+    },
+    {
+      "id": "note",
+      "type": "text",
+      "label": "Observação",
+      "group": "Tabela",
+      "placeholder": "Medidas do corpo, em centímetros."
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Fundo"
+        },
+        {
+          "value": "surface",
+          "label": "Superfície"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Contraste"
+        }
+      ],
+      "default": "surface",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

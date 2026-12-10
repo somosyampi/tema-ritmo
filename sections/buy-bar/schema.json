@@ -1,0 +1,43 @@
+{
+  "name": "Barra de compra fixa",
+  "icon": "tag",
+  "pages": [
+    "product",
+    "landing"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "label",
+      "type": "text",
+      "label": "Texto do botão",
+      "default": "Comprar agora",
+      "help": "Leva ao bloco de compra. O formato da barra fica nas configurações do tema, no grupo Landing page."
+    },
+    {
+      "id": "photo",
+      "type": "boolean",
+      "label": "Foto do produto",
+      "default": true
+    },
+    {
+      "id": "pix",
+      "type": "boolean",
+      "label": "Preço no Pix",
+      "default": true
+    },
+    {
+      "id": "installments",
+      "type": "boolean",
+      "label": "Parcelas",
+      "default": true
+    },
+    {
+      "id": "note",
+      "type": "text",
+      "label": "Frase curta",
+      "placeholder": "Troca fácil em 7 dias",
+      "help": "Aparece no computador, ao lado do preço."
+    }
+  ]
+}
