@@ -20,7 +20,7 @@ export function Story({ settings, store, model, preview }: Props) {
   return (
     <Block settings={settings} name="chapters">
       <div className="wrap">
-        <Intro settings={{ eyebrow: settings.eyebrow, title: settings.title }} />
+        <Intro settings={{ eyebrow: settings.eyebrow, title: settings.title, align: settings.align }} />
         <div className="story" data-media={settings.media_position} data-fit={settings.fit} style={{ timelineScope: names.join(', ') } as CSSProperties}>
           <div className="story-media" aria-hidden="true">
             {items.map((item, index) => (

@@ -7889,13 +7889,13 @@ body:not(:has(.site-footer)) main {
 
 @media (prefers-reduced-motion: no-preference) {
   [data-motion] .hero-title .w > span {
-    animation: word-up 1.15s var(--ease) both;
-    animation-delay: calc(0.1s + min(var(--i), 8) * 0.075s);
+    animation: word-up 1s var(--ease) both;
+    animation-delay: calc(0.08s + min(var(--i), 6) * 0.06s);
   }
 
   [data-motion] .hero-content > :not(.hero-title) {
-    animation: fade-up 1.1s var(--ease) both;
-    animation-delay: 0.45s;
+    animation: fade-up 1s var(--ease) both;
+    animation-delay: 0.35s;
   }
 
   [data-motion] .hero-content > .eyebrow {

@@ -115,6 +115,24 @@
       "display": "buttons"
     },
     {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "left",
+          "label": "Esquerda"
+        },
+        {
+          "value": "center",
+          "label": "Centro"
+        }
+      ],
+      "default": "left",
+      "display": "buttons"
+    },
+    {
       "id": "scheme",
       "type": "select",
       "label": "Cores da seção",
