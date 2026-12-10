@@ -73,7 +73,8 @@ function Content({ model }: { model: Model }) {
 }
 
 export function Page({ model }: { model: Model }) {
-  const { store } = model
+  const { store, settings } = model
+  const over = model.sections[0]?.type === 'hero' && settings.header_transparent === true && settings.header_style !== 'side'
 
   return (
     <>
@@ -82,7 +83,7 @@ export function Page({ model }: { model: Model }) {
       </a>
       <CartProvider checkout={store.checkout} {...cartOptions(model.settings)}>
         {/* display: contents: um invólucro com caixa prenderia o cabeçalho fixo dentro dele. */}
-        <div className="page" data-motion={model.settings.motion === 'off' ? undefined : ''}>
+        <div className="page" data-motion={settings.motion === 'off' ? undefined : ''} data-over={over ? (settings.header_style as string) || 'cinema' : undefined}>
           <Sections model={model} sections={model.groups?.header ?? []} group="header" />
           <main
             id="conteudo"

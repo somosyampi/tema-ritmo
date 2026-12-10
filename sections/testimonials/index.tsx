@@ -40,7 +40,7 @@ export default function Testimonials({ settings, preview }: Props) {
         <Intro settings={settings} center={settings.align === 'center'} />
       </div>
       {marquee ? (
-        <div className="quotes-marquee" data-speed={settings.speed}>
+        <div className="quotes-marquee" style={{ '--speed': settings.speed === 'normal' ? '56s' : '90s' } as CSSProperties}>
           <div className="marquee-track">
             <ul className="quotes">{half(false)}</ul>
             <ul className="quotes quotes-copy" aria-hidden="true">

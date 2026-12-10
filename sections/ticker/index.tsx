@@ -1,3 +1,4 @@
+import type { CSSProperties } from 'react'
 import { payment } from '../../src/card'
 import { Icon, route, type Props, type Settings } from '../../src/shared'
 import Link from '../../src/shims/link'
@@ -27,7 +28,14 @@ export default function Ticker({ settings, store }: Props) {
   )
 
   return (
-    <section className="ticker" data-scheme={settings.scheme || 'accent'} data-speed={settings.speed} data-direction={settings.direction} data-size={settings.size} aria-label="Vantagens da loja">
+    <section
+      className="ticker"
+      data-scheme={settings.scheme || 'accent'}
+      data-direction={settings.direction}
+      data-size={settings.size}
+      style={{ '--speed': settings.speed === 'slow' ? '72s' : settings.speed === 'fast' ? '24s' : '44s' } as CSSProperties}
+      aria-label="Vantagens da loja"
+    >
       <div className="ticker-track">
         {list(false)}
         {list(true)}
