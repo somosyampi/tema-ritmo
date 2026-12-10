@@ -1,6 +1,6 @@
 {
   "name": "Detalhes",
-  "icon": "images",
+  "icon": "magnifying-glass-plus",
   "pages": [
     "product",
     "landing"
