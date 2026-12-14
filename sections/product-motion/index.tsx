@@ -1,5 +1,5 @@
-import { youtubeId } from '@yampi/store-components/lib/format'
-import { Video } from '@yampi/store-components/video'
+import { youtubeId } from '@useyampi/store-components/lib/format'
+import { Video } from '@useyampi/store-components/video'
 import { HeroVideo } from '../../src/islands'
 import { Block, Hint, productOf, type Props } from '../../src/shared'
 import Image from '../../src/shims/image'

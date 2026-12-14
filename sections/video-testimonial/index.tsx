@@ -1,6 +1,6 @@
-import { OFFER_ID } from '@yampi/store-components/lib/landing'
-import { Rating } from '@yampi/store-components/rating'
-import { Video } from '@yampi/store-components/video'
+import { OFFER_ID } from '@useyampi/store-components/lib/landing'
+import { Rating } from '@useyampi/store-components/rating'
+import { Video } from '@useyampi/store-components/video'
 import { Block, Hint, Icon, productOf, route, type Props } from '../../src/shared'
 import Link from '../../src/shims/link'
 

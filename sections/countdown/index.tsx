@@ -1,5 +1,5 @@
-import { LandingCountdown } from '@yampi/store-components/landing-countdown'
-import { countdownEnd, OFFER_ID } from '@yampi/store-components/lib/landing'
+import { LandingCountdown } from '@useyampi/store-components/landing-countdown'
+import { countdownEnd, OFFER_ID } from '@useyampi/store-components/lib/landing'
 import { Hint, Icon, productOf, route, Scene, type Props } from '../../src/shared'
 import Image from '../../src/shims/image'
 import Link from '../../src/shims/link'
